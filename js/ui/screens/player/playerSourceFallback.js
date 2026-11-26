@@ -67,7 +67,7 @@ export function createPlayerSourceFallbackMethods() {
             }
           );
         },
-        torrent ? 180000 : 90000
+        torrent ? 300000 :180000
       );
     },
     captureSourcePlaybackRestore() {
